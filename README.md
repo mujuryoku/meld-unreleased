@@ -8,6 +8,9 @@ A plugin that adds [unreleased.world](https://www.unreleased.world) to Meld.
 
 Songs play on the site's own page, not in Meld's player, and stop when the window is closed. On Android, "Continue with Google" may be refused, because Google blocks some sign-ins inside apps.
 
+> [!WARNING]
+> **Early test version.** It is meant for trying out plugins in the Android app. Everything else is **untested**, including Meld on Windows, macOS, Linux and iOS.
+
 ## Install
 
 This needs a build of Meld with plugin support. The official Meld releases do not have it.
