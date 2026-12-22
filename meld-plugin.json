@@ -1,14 +1,16 @@
 {
   "meldPlugin": 1,
   "name": "unreleased.world",
-  "description": "The newest leaks on Home, with sign-in to the site.",
+  "description": "The newest leaks on Home, played from YouTube, with sign-in to the site.",
   "site": "https://www.unreleased.world/home",
   "signIn": "https://www.unreleased.world/home",
   "feeds": [
     {
       "title": "New leaks",
       "url": "https://www.unreleased.world/leaks.xml",
-      "page": "https://www.unreleased.world/leaks"
+      "page": "https://www.unreleased.world/leaks",
+      "play": "youtube",
+      "album": 1
     }
   ]
 }
